@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <title>
+            Arrays
+        </title>
+    </head>
+    <body>
+    <h1>Arrays</h1>
+    <p id="one"></p>
+    <p id="two"></p>
+    <p id="three"></p>
+    <p id="four"></p>
+    <p id="five"></p>
+    <script>
+        var fruits = ["apple", 'banana', 'orange', 'grape', 'mango'];
+        document.getElementById('one').innerHTML = fruits[0];
+        document.getElementById('two').innerHTML = fruits.join("+");
+        document.getElementById('three').innerHTML = fruits;
+        fruits.pop();
+        fruits.pop();
+        document.getElementById('four').innerHTML = fruits;
+        fruits.push("strawberry");
+        document.getElementById('five').innerHTML = fruits;
+    </script>
+    </body>
+</html>
